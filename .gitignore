@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+*.log
+.DS_Store
+
+# Secrets: only the empty template is ever committed
+.env
+.env.*
+!.env.example
